@@ -1,0 +1,14 @@
+# AyuRithm Backend Dependencies
+
+# FastAPI Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Validation
+pydantic==1.10.13
+
+# CORS Support
+python-multipart==0.0.6
+
+# Note: Using rule-based pattern matching instead of spaCy
+# to avoid Python 3.12 compatibility issues
